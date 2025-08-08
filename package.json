@@ -1,0 +1,48 @@
+{
+    "name": "laporin-lingkungan",
+    "version": "1.0.0",
+    "description": "Sistem pelaporan lingkungan berbasis web yang responsive",
+    "main": "js/app.js",
+    "scripts": {
+        "build": "npm run build:css && npm run build:js",
+        "build:css": "sass css/style.scss:css/style.min.css --style compressed",
+        "build:js": "uglifyjs js/app.js -o js/app.min.js",
+        "watch": "npm run watch:css & npm run watch:js",
+        "watch:css": "sass --watch css/style.scss:css/style.min.css",
+        "watch:js": "nodemon --watch js/app.js --exec 'npm run build:js'",
+        "lint": "eslint js/*.js",
+        "lint:fix": "eslint js/*.js --fix",
+        "test": "jest",
+        "dev": "npm run watch"
+    },
+    "keywords": [
+        "environment",
+        "reporting",
+        "bootstrap",
+        "responsive",
+        "php",
+        "web"
+    ],
+    "author": "Laporin Lingkungan Team",
+    "license": "MIT",
+    "devDependencies": {
+        "eslint": "^8.0.0",
+        "jest": "^29.0.0",
+        "nodemon": "^3.0.0",
+        "sass": "^1.60.0",
+        "uglify-js": "^3.17.0"
+    },
+    "dependencies": {
+        "bootstrap": "^5.3.7",
+        "@fortawesome/fontawesome-free": "^6.4.0"
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead"
+    ],
+    "engines": {
+        "node": ">=16.0.0",
+        "npm": ">=8.0.0"
+    }
+} 

@@ -1,0 +1,111 @@
+# Laporin Lingkungan - .gitignore
+
+# Dependencies
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+yarn.lock
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.staging
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+error_log
+access_log
+
+# Cache and temporary files
+cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Uploaded files (except sample images)
+uploads/*
+!uploads/.gitkeep
+!uploads/sample/
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Configuration files with sensitive data
+config.php
+database.php
+db_config.php
+
+# Session files
+sessions/
+*.sess
+
+# Compiled files
+*.min.css
+*.min.js
+*.compiled.css
+*.compiled.js
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+*.lnk
+
+# Linux
+*~
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Security
+.htpasswd
+.htaccess.backup
+*.key
+*.pem
+*.crt
+
+# Testing
+/tests/
+phpunit.xml
+.phpunit.result.cache
+
+# Documentation build
+/docs/build/
+/docs/_build/
+
+# Deployment
+/deploy/
+/build/
+/dist/
+
+# Local development
+local.php
+local_config.php 
